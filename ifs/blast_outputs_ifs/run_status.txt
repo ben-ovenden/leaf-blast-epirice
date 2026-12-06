@@ -1,9 +1,9 @@
-run_date=2026-11-30
-utc_date=2026-11-29
-town_window_end=2026-11-28
+run_date=2026-12-07
+utc_date=2026-12-06
+town_window_end=2026-12-05
 towns_modelled=31
 towns_total=31
-map_window_end=2026-11-26
+map_window_end=2026-12-03
 map_cells=7721
 map_cells_grey=0
 map_behind_days=2
